@@ -427,6 +427,34 @@
         "pricing_source": "https://cloud.tencent.com/tokenhub/hy4-flash-en"
       },
       "note": "Local catalog addition, not evidence of an existing model's price change."
+    },
+    {
+      "recorded_at_utc": "2026-12-07T03:15:28Z",
+      "price_id": "glm-z-ai--glm-5-4",
+      "old": null,
+      "new": {
+        "input": 1.4,
+        "cached_input": 0.26,
+        "output": 4.4,
+        "rate_type": "standard",
+        "notes": "1M context; standard API from Dec 2; latest tariff corroborated by recent independent pricing records; official page snapshot stale.",
+        "pricing_source": "https://docs.z.ai/guides/overview/pricing"
+      },
+      "note": "New model added; standard tariff corroborated by recent secondary pricing records."
+    },
+    {
+      "recorded_at_utc": "2026-12-07T03:15:28Z",
+      "price_id": "minimax--m4",
+      "old": null,
+      "new": {
+        "input": 0.8,
+        "cached_input": 0.05,
+        "output": 3.1,
+        "rate_type": "standard",
+        "notes": "1M context; standard API from Dec 3; latest tariff corroborated by recent independent pricing records; official page snapshot stale.",
+        "pricing_source": "https://platform.minimax.io/docs/guides/pricing-paygo"
+      },
+      "note": "New model added; standard tariff corroborated by recent secondary pricing records."
     }
   ]
 }

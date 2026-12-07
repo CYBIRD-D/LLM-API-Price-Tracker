@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-07 — GLM-5.4 and MiniMax M4
+
+- Added GLM-5.4 (November 23; pay-as-you-go API December 2), Closed, approximately 750B total and undisclosed active parameters; $1.40 input / $0.26 cached input / $4.40 output per million tokens.
+- Added MiniMax M4 (December 3), Closed pending downloadable weights, 2.74T / 66B active; $0.80 input / $0.05 cached input / $3.10 output per million tokens.
+- Standard rates only. The official pricing-page snapshots available to this review were stale, so recent secondary pricing records corroborate both tariffs. Other rates unchanged.
+
 ## 2026-11-18 — Hy4 Flash and GPT-6.2 Astra / Sol
 
 - Added **Tencent Hy4 Flash** (November 16, 2026): **224B total / 12B active**, including 64B Engram parameters, 1M context and text/image input. Marked **Closed**: Tencent plans to release weights, but no matching official checkpoint is downloadable yet.

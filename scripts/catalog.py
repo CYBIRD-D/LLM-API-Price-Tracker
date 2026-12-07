@@ -93,7 +93,7 @@ def params_display(ids: list[str], models: dict[str, dict]) -> str:
                 x=v / 1000
                 return f'{x:g}T'
             return f'{v:g}B'
-        prefix = '≈' if m.get('parameter_basis') == 'founder_claim' else ''
+        prefix = '≈' if m.get('parameter_basis') == 'founder_claim' or m.get('parameter_count_approximate') else ''
         text=prefix + size(total)
         if active is not None:
             text+=' / '+size(active)+' active'

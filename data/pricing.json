@@ -1808,7 +1808,53 @@
       "cache_write_12h": 20,
       "ultrafast_available": true,
       "launch_source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+    },
+    {
+      "id": "glm-z-ai--glm-5-4",
+      "label": "GLM-5.4",
+      "model_ids": [
+        "glm-z-ai--glm-5-4"
+      ],
+      "input": 1.4,
+      "cached_input": 0.26,
+      "output": 4.4,
+      "rate_type": "standard",
+      "notes": "1M context; standard API from Dec 2; latest tariff corroborated by recent independent pricing records; official page snapshot stale.",
+      "pricing_source": "https://docs.z.ai/guides/overview/pricing",
+      "pricing_verified_at": "2026-12-07",
+      "pricing_review": "secondary_corroborated",
+      "pricing_corroboration": [
+        "https://aitokencost.dev/models/glm-5.4/"
+      ],
+      "context_tiers": [],
+      "promo_guaranteed_through": null,
+      "promo_ends_on": null,
+      "data_policy": "standard_or_unspecified",
+      "time_tier_utc": null
+    },
+    {
+      "id": "minimax--m4",
+      "label": "MiniMax M4",
+      "model_ids": [
+        "minimax--m4"
+      ],
+      "input": 0.8,
+      "cached_input": 0.05,
+      "output": 3.1,
+      "rate_type": "standard",
+      "notes": "1M context; standard API from Dec 3; latest tariff corroborated by recent independent pricing records; official page snapshot stale.",
+      "pricing_source": "https://platform.minimax.io/docs/guides/pricing-paygo",
+      "pricing_verified_at": "2026-12-07",
+      "pricing_review": "secondary_corroborated",
+      "pricing_corroboration": [
+        "https://aitokencost.dev/models/minimax-m4/"
+      ],
+      "context_tiers": [],
+      "promo_guaranteed_through": null,
+      "promo_ends_on": null,
+      "data_policy": "standard_or_unspecified",
+      "time_tier_utc": null
     }
   ],
-  "last_updated": "2026-11-18"
+  "last_updated": "2026-12-07"
 }

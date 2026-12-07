@@ -144,6 +144,22 @@
         "open-source",
         "Hy4 flash"
       ]
+    },
+    {
+      "name": "GLM-5.4 architecture and weights",
+      "url": "https://z.ai/blog/glm-5.4?lang=en",
+      "patterns": [
+        "GLM-5.4",
+        "750B"
+      ]
+    },
+    {
+      "name": "MiniMax M4 weight release",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "patterns": [
+        "weights",
+        "2.74T"
+      ]
     }
   ]
 }

@@ -1412,6 +1412,45 @@
       "openness_note": "No official downloadable GPT-6.2 Sol weights; architecture/parameter count not disclosed.",
       "openness_source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
       "release_date": "2026-11-17"
+    },
+    {
+      "id": "glm-z-ai--glm-5-4",
+      "name": "GLM-5.4",
+      "provider": "GLM / Z.AI",
+      "license": null,
+      "total_parameters_b": 750,
+      "active_parameters_b": null,
+      "architecture": "Loop Transformer / MoE",
+      "parameter_source": "https://z.ai/blog/glm-5.4?lang=en",
+      "parameter_notes": "Approximately 750B scale, not an exact count; shared layers run twice without duplicating their weights. Actual active parameter count undisclosed. Pay-as-you-go API available December 2, 2026; 1M context.",
+      "metadata_verified_at": "2026-12-07",
+      "api_model_id": "glm-5.4",
+      "api_status": "active",
+      "openness": "Closed",
+      "openness_note": "Public downloadable weights not verified as of December 7, 2026; announced future weight release does not qualify as Open.",
+      "openness_source": "https://z.ai/blog/glm-5.4?lang=en",
+      "release_date": "2026-11-23",
+      "parameter_count_approximate": true,
+      "api_release_date": "2026-12-02"
+    },
+    {
+      "id": "minimax--m4",
+      "name": "MiniMax M4",
+      "provider": "MiniMax",
+      "license": null,
+      "total_parameters_b": 2740,
+      "active_parameters_b": 66,
+      "architecture": "Multimodal MoE / MSA2",
+      "parameter_source": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "parameter_notes": "Official model repository specifies 2.74T total / 66B active, native multimodal input and 1M context. Repository states weights will follow; no matching public checkpoint or license verified.",
+      "metadata_verified_at": "2026-12-07",
+      "api_model_id": "MiniMax-M4",
+      "api_status": "active",
+      "openness": "Closed",
+      "openness_note": "Public downloadable weights not verified as of December 7, 2026; announced future weight release does not qualify as Open.",
+      "openness_source": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "release_date": "2026-12-03",
+      "api_release_date": "2026-12-03"
     }
   ]
 }

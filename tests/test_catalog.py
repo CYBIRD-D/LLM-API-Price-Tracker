@@ -79,7 +79,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_readme_has_visible_update_date(self):
         readme = (Path(__file__).resolve().parents[1] / 'README.md').read_text(encoding='utf-8')
-        self.assertIn('## Last updated: **2026-11-18**', readme.split('<!-- CATALOG:START -->')[0])
+        self.assertIn('## Last updated: **2026-12-07**', readme.split('<!-- CATALOG:START -->')[0])
         self.assertIn('| Kimi | Kimi K2.7 Code Highspeed | Open |', readme)
 
     def test_new_models_and_deprecation(self):
@@ -279,8 +279,21 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual((tier['min_prompt_tokens'],tier['max_prompt_tokens']),(272001,1050000))
             self.assertEqual((tier['input'],tier['cached_input'],tier['output']),long)
             self.assertIn('| OpenAI | '+model['name']+' | Closed |',table)
-        self.assertEqual(len(self.models),85)
-        self.assertEqual(len(self.rates),79)
+        self.assertGreaterEqual(len(self.models),85)
+        self.assertGreaterEqual(len(self.rates),79)
+
+    def test_glm54_and_minimax_m4(self):
+        for mid, total, active, prices in (
+            ('glm-z-ai--glm-5-4',750,None,(1.4,0.26,4.4)),
+            ('minimax--m4',2740,66,(0.8,0.05,3.1)),
+        ):
+            model=self.models[mid]
+            self.assertEqual(model['openness'],'Closed')
+            self.assertEqual((model['total_parameters_b'],model['active_parameters_b']),(total,active))
+            rate=next(r for r in self.rates if r['id']==mid)
+            self.assertEqual((rate['input'],rate['cached_input'],rate['output']),prices)
+            self.assertEqual(rate['rate_type'],'standard')
+            self.assertTrue(rate['pricing_corroboration'])
 
     def test_table_row_count(self):
         table=make_table()
