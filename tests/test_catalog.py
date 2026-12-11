@@ -79,7 +79,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_readme_has_visible_update_date(self):
         readme = (Path(__file__).resolve().parents[1] / 'README.md').read_text(encoding='utf-8')
-        self.assertIn('## Last updated: **2026-12-07**', readme.split('<!-- CATALOG:START -->')[0])
+        self.assertIn('## Last updated: **2026-12-11**', readme.split('<!-- CATALOG:START -->')[0])
         self.assertIn('| Kimi | Kimi K2.7 Code Highspeed | Open |', readme)
 
     def test_new_models_and_deprecation(self):
@@ -225,7 +225,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual((e['input'],e['cached_input'],e['output']),(0.10,0.004,0.50))
         self.assertEqual(e['context_tiers'][0]['min_prompt_tokens'],200001)
         self.assertEqual((e['context_tiers'][0]['input'],e['context_tiers'][0]['cached_input'],e['context_tiers'][0]['output']),(0.30,0.012,1.50))
-        self.assertIn('| Meta | Muse Ember | Closed |',make_table())
+        self.assertIn('| Meta | Muse Ember 1.0 | Closed |',make_table())
         self.assertIn('| Anthropic | Claude Fable 5.2 | Closed |',make_table())
 
     def test_gemini4_carbon_undiscounted_only(self):
@@ -294,6 +294,19 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual((rate['input'],rate['cached_input'],rate['output']),prices)
             self.assertEqual(rate['rate_type'],'standard')
             self.assertTrue(rate['pricing_corroboration'])
+
+    def test_muse_ember_11(self):
+        model=self.models['meta--muse-ember-1-1']
+        self.assertEqual(model['api_model_id'],'muse-ember-1.1')
+        self.assertEqual(model['openness'],'Closed')
+        self.assertIsNone(model['total_parameters_b'])
+        rates=[r for r in self.rates if model['id'] in r['model_ids']]
+        self.assertEqual(len(rates),1)
+        r=rates[0]
+        self.assertEqual((r['input'],r['cached_input'],r['output']),(0.07,0.002,0.35))
+        self.assertEqual(r['context_tiers'],[])
+        self.assertEqual(r['rate_type'],'standard')
+        self.assertIn('| Meta | Muse Ember 1.1 | Closed |',make_table())
 
     def test_table_row_count(self):
         table=make_table()

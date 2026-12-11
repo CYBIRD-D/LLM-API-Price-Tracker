@@ -648,6 +648,14 @@
       "rate_type": "standard",
       "notes": "1M context; standard API from Dec 3; latest tariff corroborated by recent independent pricing records; official page snapshot stale.",
       "pricing_source": "https://platform.minimax.io/docs/guides/pricing-paygo"
+    },
+    "meta--muse-ember-1-1": {
+      "input": 0.07,
+      "cached_input": 0.002,
+      "output": 0.35,
+      "rate_type": "standard",
+      "notes": "1M context; no long-context surcharge; normal list price; temporary free launch access through Dec 15, 23:59 PST",
+      "pricing_source": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
     }
   }
 }

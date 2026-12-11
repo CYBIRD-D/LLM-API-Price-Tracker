@@ -1323,7 +1323,7 @@
     },
     {
       "id": "meta--muse-ember-1-0",
-      "name": "Muse Ember",
+      "name": "Muse Ember 1.0",
       "provider": "Meta",
       "license": null,
       "total_parameters_b": null,
@@ -1451,6 +1451,24 @@
       "openness_source": "https://github.com/MiniMax-AI/MiniMax-M4",
       "release_date": "2026-12-03",
       "api_release_date": "2026-12-03"
+    },
+    {
+      "id": "meta--muse-ember-1-1",
+      "name": "Muse Ember 1.1",
+      "provider": "Meta",
+      "license": null,
+      "total_parameters_b": null,
+      "active_parameters_b": null,
+      "architecture": null,
+      "parameter_source": null,
+      "parameter_notes": "Multimodal execution model with sparse attention; 1,048,576-token context, 524,288 maximum output tokens; text, image, video, audio and PDF input; text output. No disclosed parameter count or matching public checkpoint found.",
+      "metadata_verified_at": "2026-12-11",
+      "api_model_id": "muse-ember-1.1",
+      "api_status": "active",
+      "openness": "Closed",
+      "openness_note": "Hosted API release; matching downloadable weights not verified.",
+      "openness_source": "https://research.meta.ai/blog/muse-ember-1-1",
+      "release_date": "2026-12-08"
     }
   ]
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11 — Muse Ember 1.1
+
+- Added Muse Ember 1.1, released December 8, with normal API rates of $0.07 input / $0.002 cached input / $0.35 output per million tokens ($0.42 combined). No long-context premium.
+- Retained Muse Ember 1.0 at its existing rates and renamed its display label to distinguish the two versions. Both are Closed with undisclosed parameter counts.
+- Free launch access through December 15, 23:59 PST is recorded in metadata, not as a ranked promo row.
+
 ## 2026-12-07 — GLM-5.4 and MiniMax M4
 
 - Added GLM-5.4 (November 23; pay-as-you-go API December 2), Closed, approximately 750B total and undisclosed active parameters; $1.40 input / $0.26 cached input / $4.40 output per million tokens.

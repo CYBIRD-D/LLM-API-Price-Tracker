@@ -160,6 +160,15 @@
         "weights",
         "2.74T"
       ]
+    },
+    {
+      "name": "Muse Ember 1.1 launch rates",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "patterns": [
+        "$0.07",
+        "$0.35",
+        "$0.002"
+      ]
     }
   ]
 }
