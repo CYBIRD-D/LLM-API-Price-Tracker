@@ -79,8 +79,23 @@ class CatalogTests(unittest.TestCase):
 
     def test_readme_has_visible_update_date(self):
         readme = (Path(__file__).resolve().parents[1] / 'README.md').read_text(encoding='utf-8')
-        self.assertIn('## Last updated: **2026-12-11**', readme.split('<!-- CATALOG:START -->')[0])
+        self.assertIn('## Last updated: **2026-12-14**', readme.split('<!-- CATALOG:START -->')[0])
         self.assertIn('| Kimi | Kimi K2.7 Code Highspeed | Open |', readme)
+
+    def test_gpt63_astra_standard_and_long_context(self):
+        mid = 'openai--gpt-6-3-astra'
+        self.assertEqual(self.models[mid]['api_model_id'], 'gpt-6.3-astra')
+        self.assertEqual(self.models[mid]['release_date'], '2026-12-11')
+        rates = [r for r in self.rates if mid in r['model_ids']]
+        self.assertEqual(len(rates), 1)
+        rate = rates[0]
+        self.assertEqual(rate['rate_type'], 'standard')
+        self.assertEqual((rate['input'], rate['cached_input'], rate['output']), (8, 0.4, 40))
+        self.assertEqual(rate['context_tiers'], [
+            {'min_prompt_tokens': 272001, 'max_prompt_tokens': 922000,
+             'input': 16, 'cached_input': 0.8, 'output': 60}])
+        self.assertEqual((rate['cache_write'], rate['cache_write_12h']), (10, 20))
+        self.assertFalse(rate['ultrafast_available'])
 
     def test_new_models_and_deprecation(self):
         rows = {r['id']: r for r in self.rates}

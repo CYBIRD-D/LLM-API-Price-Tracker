@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — GPT-6.3 Astra
+
+- Added GPT-6.3 Astra, released December 11. Standard text API rates are unchanged from GPT-6.2 Astra: $8 input / $0.40 cached input / $40 output per million tokens ($48 combined).
+- Recorded the long-context threshold and rates, and 30-minute and 12-hour cache-write rates. The leaderboard adds only the Standard row, with GPT-6.2 Astra retained separately.
+
 ## 2026-12-11 — Muse Ember 1.1
 
 - Added Muse Ember 1.1, released December 8, with normal API rates of $0.07 input / $0.002 cached input / $0.35 output per million tokens ($0.42 combined). No long-context premium.

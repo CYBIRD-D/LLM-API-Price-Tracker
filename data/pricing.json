@@ -1810,6 +1810,38 @@
       "launch_source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
     },
     {
+      "id": "openai--gpt-6-3-astra",
+      "label": "GPT-6.3 Astra",
+      "model_ids": [
+        "openai--gpt-6-3-astra"
+      ],
+      "input": 8,
+      "cached_input": 0.4,
+      "output": 40,
+      "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "notes": "1.05M context; >272K input: $16 input / $0.80 cache / $60 output; cache write (30m/12h): $10/$20 short, $20/$40 long",
+      "pricing_verified_at": "2026-12-14",
+      "pricing_review": "source_checked",
+      "rate_type": "standard",
+      "context_tiers": [
+        {
+          "min_prompt_tokens": 272001,
+          "max_prompt_tokens": 922000,
+          "input": 16,
+          "cached_input": 0.8,
+          "output": 60
+        }
+      ],
+      "promo_guaranteed_through": null,
+      "promo_ends_on": null,
+      "data_policy": "standard_or_unspecified",
+      "time_tier_utc": null,
+      "cache_write": 10,
+      "cache_write_12h": 20,
+      "ultrafast_available": false,
+      "launch_source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
       "id": "glm-z-ai--glm-5-4",
       "label": "GLM-5.4",
       "model_ids": [

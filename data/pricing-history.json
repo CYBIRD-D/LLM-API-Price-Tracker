@@ -469,6 +469,20 @@
         "pricing_source": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
       },
       "note": "New model added at regular list price; temporary free launch access excluded from ranking."
+    },
+    {
+      "recorded_at_utc": "2026-12-14T09:25:31Z",
+      "price_id": "openai--gpt-6-3-astra",
+      "old": null,
+      "new": {
+        "input": 8,
+        "cached_input": 0.4,
+        "output": 40,
+        "rate_type": "standard",
+        "notes": "1.05M context; >272K input: $16 input / $0.80 cache / $60 output; cache write (30m/12h): $10/$20 short, $20/$40 long",
+        "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
     }
   ]
 }

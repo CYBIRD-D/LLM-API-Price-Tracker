@@ -1396,6 +1396,24 @@
       "release_date": "2026-11-17"
     },
     {
+      "id": "openai--gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "license": null,
+      "total_parameters_b": null,
+      "active_parameters_b": null,
+      "architecture": null,
+      "parameter_source": null,
+      "parameter_notes": "Released December 11, 2026. 1,050,000-token context; 922,000 max input and 128,000 max output; text, image and audio input, text output. Video understanding through the Responses API tool. Model architecture and parameter count are not disclosed.",
+      "metadata_verified_at": "2026-12-14",
+      "api_model_id": "gpt-6.3-astra",
+      "api_status": "active",
+      "openness": "Closed",
+      "openness_note": "No official downloadable GPT-6.3 Astra weights; architecture and parameter count not disclosed.",
+      "openness_source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "release_date": "2026-12-11"
+    },
+    {
       "id": "openai--gpt-6-2-sol",
       "name": "GPT-6.2 Sol",
       "provider": "OpenAI",

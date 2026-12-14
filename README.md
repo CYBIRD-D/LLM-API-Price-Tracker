@@ -1,6 +1,6 @@
 # LLM API Pricing Tracker
 
-## Last updated: **2026-12-11**
+## Last updated: **2026-12-14**
 
 > [!IMPORTANT]
 > **All prices are in US dollars per 1 million tokens.** This is an updated reference table, not a live price feed. Some older prices still need rechecking, so click the provider's Source link before relying on a number.
@@ -121,10 +121,11 @@ More detail: [How the numbers are collected](docs/methodology.md) · [Suggest a 
 | 76 | OpenAI | GPT-5.6 Sol (Regular Price) | Closed | Not disclosed | $5.00 | $0.50 | $30.00 | **$35.00** | Original price; currently $4/$20 promo | [Source](https://developers.openai.com/api/docs/pricing) |
 | 77 | Anthropic | Claude Fable 5.2 | Closed | Not disclosed | $8.00 | $0.20 | $40.00 | **$48.00** | 1M context; 5m/1h cache writes $10/$16; optional Fast mode $16 input / $80 output; standard API price, no promo | [Source](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2) |
 | 78 | OpenAI | GPT-6.2 Astra | Closed | Not disclosed | $8.00 | $0.40 | $40.00 | **$48.00** | 1.05M context; >272K input: $16 input / $0.80 cache / $60 output; cache write (30m/12h): $10/$20 | [Source](https://developers.openai.com/api/docs/models/gpt-6.2-astra) |
-| 79 | Anthropic | Claude Fable 5.1 | Closed | Not disclosed | $10.00 | $0.25 | $50.00 | **$60.00** | 1M context; low 0.025x cache-read multiplier | [Source](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 80 | Anthropic | Claude Fable 5 | Closed | Not disclosed | $10.00 | $1.00 | $50.00 | **$60.00** | — | [Source](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 81 | OpenAI | GPT-6 Astra | Closed | Not disclosed | $10.00 | $1.00 | $50.00 | **$60.00** | 1.05M context; >272K: $20/$2/$75 | [Source](https://developers.openai.com/api/docs/pricing) |
-| 82 | OpenAI | GPT-5.4/5.5 Pro | Closed | Not disclosed | $30.00 | — | $180.00 | **$210.00** | Maximum-compute tier | [Source](https://developers.openai.com/api/docs/pricing) |
+| 79 | OpenAI | GPT-6.3 Astra | Closed | Not disclosed | $8.00 | $0.40 | $40.00 | **$48.00** | 1.05M context; >272K input: $16 input / $0.80 cache / $60 output; cache write (30m/12h): $10/$20 short, $20/$40 long | [Source](https://developers.openai.com/api/docs/models/gpt-6.3-astra) |
+| 80 | Anthropic | Claude Fable 5.1 | Closed | Not disclosed | $10.00 | $0.25 | $50.00 | **$60.00** | 1M context; low 0.025x cache-read multiplier | [Source](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 81 | Anthropic | Claude Fable 5 | Closed | Not disclosed | $10.00 | $1.00 | $50.00 | **$60.00** | — | [Source](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 82 | OpenAI | GPT-6 Astra | Closed | Not disclosed | $10.00 | $1.00 | $50.00 | **$60.00** | 1.05M context; >272K: $20/$2/$75 | [Source](https://developers.openai.com/api/docs/pricing) |
+| 83 | OpenAI | GPT-5.4/5.5 Pro | Closed | Not disclosed | $30.00 | — | $180.00 | **$210.00** | Maximum-compute tier | [Source](https://developers.openai.com/api/docs/pricing) |
 <!-- CATALOG:END -->
 
 ## Use the repository

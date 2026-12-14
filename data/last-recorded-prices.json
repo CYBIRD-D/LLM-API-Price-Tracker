@@ -633,6 +633,14 @@
       "notes": "1.05M context; >272K input: $16 input / $0.80 cache / $60 output; cache write (30m/12h): $10/$20",
       "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
     },
+    "openai--gpt-6-3-astra": {
+      "input": 8,
+      "cached_input": 0.4,
+      "output": 40,
+      "rate_type": "standard",
+      "notes": "1.05M context; >272K input: $16 input / $0.80 cache / $60 output; cache write (30m/12h): $10/$20 short, $20/$40 long",
+      "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    },
     "glm-z-ai--glm-5-4": {
       "input": 1.4,
       "cached_input": 0.26,
