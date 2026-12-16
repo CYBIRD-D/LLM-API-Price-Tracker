@@ -1,6 +1,6 @@
 # LLM API Pricing Tracker
 
-## Last updated: **2026-12-14**
+## Last updated: **2026-12-16**
 
 > [!IMPORTANT]
 > **All prices are in US dollars per 1 million tokens.** This is an updated reference table, not a live price feed. Some older prices still need rechecking, so click the provider's Source link before relying on a number.
@@ -29,7 +29,7 @@ The cheapest **Combined** price comes first. Ties use the cheaper confirmed cach
 
 **Google update:** Gemini 3.5 Flash and 3.7 Flash were deprecated on October 8, 2026. Requests to those names now use Gemini 3.6 Flash and 3.8 Flash respectively, so the old standalone prices are no longer ranked. They remain documented in the model catalog.
 
-**New releases:** Muse Spark Open is a separate, publicly downloadable release. It shares the Muse Spark 1.3 base model but isn't confirmed identical to either hosted Muse Spark 1.2 or 1.3. DeepSeek V4.1 Flash 1017 replaces the older revision on the same `deepseek-flash` API alias, with unchanged token rates.
+**New releases:** Muse Spark Open is a separate, publicly downloadable release. It shares the Muse Spark 1.3 base model but isn't confirmed identical to either hosted Muse Spark 1.2 or 1.3. DeepSeek V4.1 Flash 1214 replaces 1017 on the same `deepseek-flash` API alias, with unchanged token rates.
 
 **List price vs. promotion:** Tencent Hy4 is shown at OpenRouter's normal, undiscounted list price for consistent comparison. OpenRouter currently shows a 50% discount; the reduced rate is in Notes but is not a separate leaderboard row.
 
@@ -53,13 +53,13 @@ More detail: [How the numbers are collected](docs/methodology.md) · [Suggest a 
 | 8 | OpenAI | GPT-6 Luna | Closed | Not disclosed | $0.10 | $0.01 | $0.50 | **$0.60** | 1.05M context; >272K: $0.20/$0.75 | [Source](https://developers.openai.com/api/docs/pricing) |
 | 9 | Qwen | Qwen3.8 Flash | Open | [125B / 6B active](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | $0.15 | — | $0.47 | **$0.62** | International; 1M context | [Source](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
 | 10 | GLM / Z.AI | GLM-5.3-Flash | Open | [320B / 18B active](https://huggingface.co/zai-org/GLM-5.3-Flash) | $0.15 | $0.03 | $0.50 | **$0.65** | Standard price | [Source](https://docs.z.ai/guides/overview/pricing) |
-| 11 | DeepSeek | DeepSeek V4.1 Flash 1017 — Off-peak | Open | [552B / 8B–16B active](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) | $0.15 | $0.003 | $0.60 | **$0.75** | 1M context; 1017 update (unchanged API rates); off-peak pricing | [Source](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 11 | DeepSeek | DeepSeek V4.1 Flash 1214 — Off-peak | Open | [552B / 8B–16B active](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | $0.15 | $0.003 | $0.60 | **$0.75** | 1M context; 1214 update (unchanged API rates); off-peak pricing | [Source](https://api-docs.deepseek.com/quick_start/pricing/) |
 | 12 | MiniMax | MiniMax M3.1 Flash | Open | [428B / 23B active](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash) | $0.15 | $0.015 | $0.60 | **$0.75** | 1M context; model weights now publicly available; multimodal input | [Source](https://www.minimax.io/blog/minimax-m31f) |
 | 13 | Mistral | Mistral Small 4 | Open | [119B / 6.5B active](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) | $0.15 | $0.015 | $0.60 | **$0.75** | 256K context | [Source](https://docs.mistral.ai/models/mistral-small-4-0-26-03) |
 | 14 | OpenAI | GPT-5.6 Luna | Closed | Not disclosed | $0.20 | $0.02 | $1.20 | **$1.40** | >272K: $0.40/$1.80 | [Source](https://developers.openai.com/api/docs/pricing) |
 | 15 | Meta / OpenRouter | Muse Glimmer 30B | Open | [30B](https://openrouter.ai/meta/muse-glimmer-30b) | $0.30 | $0.04 | $1.10 | **$1.40** | 131K context | [Source](https://openrouter.ai/meta/muse-glimmer-30b) |
 | 16 | OpenAI | GPT-5.4 nano | Closed | Not disclosed | $0.20 | $0.02 | $1.25 | **$1.45** | — | [Source](https://developers.openai.com/api/docs/pricing) |
-| 17 | DeepSeek | DeepSeek V4.1 Flash 1017 — Peak | Open | [552B / 8B–16B active](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) | $0.30 | $0.006 | $1.20 | **$1.50** | 1M context; 1017 update (unchanged API rates); peak pricing | [Source](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 17 | DeepSeek | DeepSeek V4.1 Flash 1214 — Peak | Open | [552B / 8B–16B active](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | $0.30 | $0.006 | $1.20 | **$1.50** | 1M context; 1214 update (unchanged API rates); peak pricing | [Source](https://api-docs.deepseek.com/quick_start/pricing/) |
 | 18 | MiniMax | MiniMax M2.7 | Open | [230B / 10B active](https://developer.nvidia.com/blog/minimax-m2-7-advances-scalable-agentic-workflows-on-nvidia-platforms-for-complex-ai-applications) | $0.30 | $0.06 | $1.20 | **$1.50** | ~205K context; cache write $0.375/MTok | [Source](https://platform.minimax.io/docs/guides/pricing-paygo) |
 | 19 | MiniMax | MiniMax M3 | Open | [428B / 23B active](https://huggingface.co/MiniMaxAI/MiniMax-M3) | $0.30 | $0.06 | $1.20 | **$1.50** | ≤512K prompt; >512K: $0.60 input / $0.12 cache / $2.40 output; permanent 50% discount | [Source](https://platform.minimax.io/docs/guides/pricing-paygo) |
 | 20 | Qwen | Qwen3.7 Plus (Promo) | Closed | [397B / 17B active](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | $0.32 | — | $1.28 | **$1.60** | International alias; 20% off; regular $0.40/$1.60 | [Source](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
