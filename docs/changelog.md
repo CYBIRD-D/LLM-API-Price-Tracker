@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-16 — DeepSeek V4.1 Flash 1214
+
+- Added the December 14 MIT-licensed checkpoint; the existing `deepseek-flash` alias now serves 1214. Preserved the 1017 checkpoint in the model catalog as superseded.
+- Confirmed peak and off-peak token rates are unchanged against the [official pricing page](https://api-docs.deepseek.com/quick_start/pricing/). Updated the two existing rate labels, sources and verification dates; no new ranked rows or price-change events. Updated the baseline notes to avoid a metadata-only price event.
+
 ## 2026-12-14 — GPT-6.3 Astra
 
 - Added GPT-6.3 Astra, released December 11. Standard text API rates are unchanged from GPT-6.2 Astra: $8 input / $0.40 cached input / $40 output per million tokens ($48 combined).
