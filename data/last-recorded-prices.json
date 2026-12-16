@@ -62,7 +62,7 @@
       "cached_input": 0.003,
       "output": 0.6,
       "rate_type": "off_peak",
-      "notes": "1M context; 1017 update (unchanged API rates); off-peak pricing",
+      "notes": "1M context; 1214 update (unchanged API rates); off-peak pricing",
       "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing/"
     },
     "mistral--mistral-small-4": {
@@ -102,7 +102,7 @@
       "cached_input": 0.006,
       "output": 1.2,
       "rate_type": "peak",
-      "notes": "1M context; 1017 update (unchanged API rates); peak pricing",
+      "notes": "1M context; 1214 update (unchanged API rates); peak pricing",
       "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing/"
     },
     "qwen--qwen3-7-plus-promo": {
