@@ -77,9 +77,19 @@ class CatalogTests(unittest.TestCase):
         self.assertIsNone(turbo['total_parameters_b'])
         self.assertEqual(self.models['glm-z-ai--glm-5']['openness'], 'Open')
 
+    def test_glimmer_15_and_helium(self):
+        prices = {r['label']: r for r in self.rates}
+        for label, access, cost in [('Muse Glimmer 1.5', 'Open', (0.30, 0.04, 1.20)),
+                                    ('Gemini Helium', 'Closed', (1.50, 0.075, 7.50))]:
+            rate = prices[label]
+            model = self.models[rate['model_ids'][0]]
+            self.assertEqual(model['openness'], access)
+            self.assertEqual(model['release_date'], '2026-12-18')
+            self.assertEqual((rate['input'], rate['cached_input'], rate['output']), cost)
+
     def test_readme_has_visible_update_date(self):
         readme = (Path(__file__).resolve().parents[1] / 'README.md').read_text(encoding='utf-8')
-        self.assertIn('## Last updated: **2026-12-14**', readme.split('<!-- CATALOG:START -->')[0])
+        self.assertIn('## Last updated: **2026-12-19**', readme.split('<!-- CATALOG:START -->')[0])
         self.assertIn('| Kimi | Kimi K2.7 Code Highspeed | Open |', readme)
 
     def test_gpt63_astra_standard_and_long_context(self):
@@ -136,13 +146,13 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('| MiniMax | MiniMax M3 | Open |', tab)
         self.assertIn('| MiniMax | MiniMax M3 — Priority | Open |', tab)
 
-    def test_muse_spark_open_and_deepseek_1017(self):
+    def test_muse_spark_open_and_deepseek_1214(self):
         muse=self.models['meta-openrouter--muse-spark-open']
         self.assertEqual(muse['openness'],'Open')
         self.assertEqual(muse['total_parameters_b'],816)
         self.assertEqual(muse['active_parameters_b'],42)
         self.assertEqual(self.models['meta-openrouter--muse-spark-1-2']['openness'],'Closed')
-        deep=self.models['deepseek--deepseek-v4-1-flash-1017']
+        deep=self.models['deepseek--deepseek-v4-1-flash-1214']
         self.assertEqual(deep['openness'],'Open')
         self.assertEqual(deep['api_model_id'],'deepseek-flash')
         self.assertEqual(deep['total_parameters_b'],552)

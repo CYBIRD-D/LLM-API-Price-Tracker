@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19 — Muse Glimmer 1.5 and Gemini Helium
+
+Added [Muse Glimmer 1.5](https://openrouter.ai/meta/muse-glimmer-1.5) alongside Glimmer 30B and [Gemini Helium](https://ai.google.dev/gemini-api/docs/pricing#gemini-helium) at standard rates. Helium supports implicit caching only. Both models launched on December 18.
+
 ## 2026-12-16 — DeepSeek V4.1 Flash 1214
 
 - Added the December 14 MIT-licensed checkpoint; the existing `deepseek-flash` alias now serves 1214. Preserved the 1017 checkpoint in the model catalog as superseded.

@@ -1511,6 +1511,40 @@
       "openness_note": "Hosted API release; matching downloadable weights not verified.",
       "openness_source": "https://research.meta.ai/blog/muse-ember-1-1",
       "release_date": "2026-12-08"
+    },
+    {
+      "id": "meta-openrouter--muse-glimmer-1-5",
+      "name": "Muse Glimmer 1.5",
+      "provider": "Meta / OpenRouter",
+      "license": "apache-2.0",
+      "total_parameters_b": 30,
+      "active_parameters_b": null,
+      "architecture": "Dense",
+      "parameter_source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "parameter_notes": null,
+      "metadata_verified_at": "2026-12-19",
+      "api_model_id": "meta/muse-glimmer-1.5",
+      "api_status": "active",
+      "openness": "Open",
+      "openness_source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "release_date": "2026-12-18"
+    },
+    {
+      "id": "google--gemini-helium",
+      "name": "Gemini Helium",
+      "provider": "Google",
+      "license": null,
+      "total_parameters_b": null,
+      "active_parameters_b": null,
+      "architecture": null,
+      "parameter_source": null,
+      "parameter_notes": null,
+      "metadata_verified_at": "2026-12-19",
+      "api_model_id": "gemini-helium",
+      "api_status": "active",
+      "openness": "Closed",
+      "openness_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "release_date": "2026-12-18"
     }
   ]
 }
