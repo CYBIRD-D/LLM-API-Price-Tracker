@@ -1,5 +1,7 @@
 # LLM API Pricing Tracker
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 ## Last updated: **2026-12-19**
 
 > [!IMPORTANT]
@@ -165,4 +167,4 @@ The `source-watch.yml` scheduled workflow checks a small set of monitored pages 
 
 ## Contributing and licensing
 
-Dataset/editorial code is made available under the **MIT License**; this **does not** relicense any third-party model weights, text, trademarks, or vendors' documentation. Always read the actual license of each model. For corrections, open a pull request or issue and include official citations.
+Original dataset compilations and editorial code by CYBIRD-D are licensed under [MITNC-1.0](./LICENSE) starting with this change. Earlier MIT releases retain their original terms. This **does not** relicense any third-party model weights, text, trademarks, or vendors' documentation. Always read the actual license of each model. For corrections, open a pull request or issue and include official citations.
