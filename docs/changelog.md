@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-26 — December model prices
+
+Added Mistral 5 Nano and Flash, Claude Opus and Sonnet 5.6, and Hy4.1 Flash. The Tencent row ranks the list price. Kimi K3.2 Flash uses announced rates while [self-service API access](https://platform.kimi.com/docs/pricing/chat) and downloadable weights are pending.
+
 ## 2026-12-19 — Muse Glimmer 1.5 and Gemini Helium
 
 Added [Muse Glimmer 1.5](https://openrouter.ai/meta/muse-glimmer-1.5) alongside Glimmer 30B and [Gemini Helium](https://ai.google.dev/gemini-api/docs/pricing#gemini-helium) at standard rates. Helium supports implicit caching only. Both models launched on December 18.

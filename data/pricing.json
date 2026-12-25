@@ -1955,7 +1955,138 @@
       "promo_ends_on": null,
       "data_policy": "standard_or_unspecified",
       "time_tier_utc": null
+    },
+    {
+      "id": "mistral--mistral-5-nano",
+      "label": "Mistral 5 Nano",
+      "model_ids": [
+        "mistral--mistral-5-nano"
+      ],
+      "input": 0.105,
+      "cached_input": 0.0125,
+      "output": 0.3,
+      "rate_type": "standard",
+      "notes": "Public preview",
+      "pricing_source": "https://docs.mistral.ai/inference/pricing?currency=usd",
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
+      "context_tiers": [],
+      "promo_guaranteed_through": null,
+      "promo_ends_on": null,
+      "data_policy": "standard_or_unspecified",
+      "time_tier_utc": null
+    },
+    {
+      "id": "mistral--mistral-5-flash",
+      "label": "Mistral 5 Flash",
+      "model_ids": [
+        "mistral--mistral-5-flash"
+      ],
+      "input": 0.21,
+      "cached_input": 0.025,
+      "output": 0.6,
+      "rate_type": "standard",
+      "notes": "Public preview",
+      "pricing_source": "https://docs.mistral.ai/inference/pricing?currency=usd",
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
+      "context_tiers": [],
+      "promo_guaranteed_through": null,
+      "promo_ends_on": null,
+      "data_policy": "standard_or_unspecified",
+      "time_tier_utc": null
+    },
+    {
+      "id": "anthropic--claude-opus-5-6",
+      "label": "Claude Opus 5.6",
+      "model_ids": [
+        "anthropic--claude-opus-5-6"
+      ],
+      "input": 4,
+      "cached_input": 0.2,
+      "output": 20,
+      "rate_type": "standard",
+      "notes": "1M context, 128K output. 5m/1h cache writes $5/$8",
+      "pricing_source": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
+      "context_tiers": [],
+      "promo_guaranteed_through": null,
+      "promo_ends_on": null,
+      "data_policy": "standard_or_unspecified",
+      "time_tier_utc": null
+    },
+    {
+      "id": "anthropic--claude-sonnet-5-6",
+      "label": "Claude Sonnet 5.6",
+      "model_ids": [
+        "anthropic--claude-sonnet-5-6"
+      ],
+      "input": 2,
+      "cached_input": 0.1,
+      "output": 10,
+      "rate_type": "standard",
+      "notes": "1M context, 128K output. 5m/1h cache writes $2.50/$4",
+      "pricing_source": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
+      "context_tiers": [],
+      "promo_guaranteed_through": null,
+      "promo_ends_on": null,
+      "data_policy": "standard_or_unspecified",
+      "time_tier_utc": null
+    },
+    {
+      "id": "kimi--kimi-k3-2-flash",
+      "label": "Kimi K3.2 Flash",
+      "model_ids": [
+        "kimi--kimi-k3-2-flash"
+      ],
+      "input": 0.3,
+      "cached_input": 0.006,
+      "output": 1.2,
+      "rate_type": "standard",
+      "notes": "Announced prices only. Self-service API pending. 1M context, weights planned.",
+      "pricing_source": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
+      "context_tiers": [],
+      "promo_guaranteed_through": null,
+      "promo_ends_on": null,
+      "data_policy": "standard_or_unspecified",
+      "time_tier_utc": null,
+      "cache_write": 0.3,
+      "cache_write_1h": 0.6
+    },
+    {
+      "id": "tencent-openrouter--hy4-1-flash",
+      "label": "Hy4.1 Flash",
+      "model_ids": [
+        "tencent-openrouter--hy4-1-flash"
+      ],
+      "input": 0.07,
+      "cached_input": 0.003,
+      "output": 0.281,
+      "rate_type": "standard",
+      "notes": "Tencent Cloud list price. 50% off on Dec 26 ($0.035 input / $0.0015 cache / $0.1405 output). 1M context.",
+      "pricing_source": "https://openrouter.ai/tencent/hy4.1-flash",
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
+      "context_tiers": [],
+      "promo_guaranteed_through": null,
+      "promo_ends_on": null,
+      "data_policy": "standard_or_unspecified",
+      "time_tier_utc": null,
+      "pricing_basis": "undiscounted_list_price",
+      "current_promotion": {
+        "input": 0.035,
+        "cached_input": 0.0015,
+        "output": 0.1405,
+        "discount": "50%",
+        "source": "https://openrouter.ai/tencent/hy4.1-flash",
+        "as_of": "2026-12-26"
+      }
     }
   ],
-  "last_updated": "2026-12-16"
+  "last_updated": "2026-12-26"
 }

@@ -89,7 +89,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_readme_has_visible_update_date(self):
         readme = (Path(__file__).resolve().parents[1] / 'README.md').read_text(encoding='utf-8')
-        self.assertIn('## Last updated: **2026-12-19**', readme.split('<!-- CATALOG:START -->')[0])
+        self.assertIn('## Last updated: **2026-12-26**', readme.split('<!-- CATALOG:START -->')[0])
         self.assertIn('| Kimi | Kimi K2.7 Code Highspeed | Open |', readme)
 
     def test_gpt63_astra_standard_and_long_context(self):

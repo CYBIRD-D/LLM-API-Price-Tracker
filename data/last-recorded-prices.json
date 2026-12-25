@@ -680,6 +680,54 @@
       "rate_type": "standard",
       "notes": "1M context, implicit caching only, output includes thinking tokens",
       "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium"
+    },
+    "mistral--mistral-5-nano": {
+      "input": 0.105,
+      "cached_input": 0.0125,
+      "output": 0.3,
+      "rate_type": "standard",
+      "notes": "Public preview",
+      "pricing_source": "https://docs.mistral.ai/inference/pricing?currency=usd"
+    },
+    "mistral--mistral-5-flash": {
+      "input": 0.21,
+      "cached_input": 0.025,
+      "output": 0.6,
+      "rate_type": "standard",
+      "notes": "Public preview",
+      "pricing_source": "https://docs.mistral.ai/inference/pricing?currency=usd"
+    },
+    "anthropic--claude-opus-5-6": {
+      "input": 4,
+      "cached_input": 0.2,
+      "output": 20,
+      "rate_type": "standard",
+      "notes": "1M context, 128K output. 5m/1h cache writes $5/$8",
+      "pricing_source": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+    },
+    "anthropic--claude-sonnet-5-6": {
+      "input": 2,
+      "cached_input": 0.1,
+      "output": 10,
+      "rate_type": "standard",
+      "notes": "1M context, 128K output. 5m/1h cache writes $2.50/$4",
+      "pricing_source": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
+    },
+    "kimi--kimi-k3-2-flash": {
+      "input": 0.3,
+      "cached_input": 0.006,
+      "output": 1.2,
+      "rate_type": "standard",
+      "notes": "Announced prices only. Self-service API pending. 1M context, weights planned.",
+      "pricing_source": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+    },
+    "tencent-openrouter--hy4-1-flash": {
+      "input": 0.07,
+      "cached_input": 0.003,
+      "output": 0.281,
+      "rate_type": "standard",
+      "notes": "Tencent Cloud list price. 50% off on Dec 26 ($0.035 input / $0.0015 cache / $0.1405 output). 1M context.",
+      "pricing_source": "https://openrouter.ai/tencent/hy4.1-flash"
     }
   }
 }
