@@ -113,10 +113,8 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(self.models['meta--muse-wonder-1-0']['openness'], 'Closed')
         self.assertEqual(self.models['meta--muse-wonder-full-1-0']['api_status'], 'subscription_only')
         self.assertNotIn('meta--muse-wonder-full-1-0', [mid for r in self.rates for mid in r['model_ids']])
-        self.assertEqual(rows['google--gemini-4-argon-promo']['input'], 2.0)
-        self.assertEqual(rows['google--gemini-4-argon-promo']['output'], 10.0)
-        self.assertEqual(rows['google--gemini-4-argon-promo']['promo_ends_on'], '2026-11-30')
-        self.assertEqual(rows['google--gemini-4-argon-regular']['effective_from'], '2026-12-01')
+        self.assertFalse(any('google--gemini-4-argon' in r['model_ids'] for r in self.rates))
+        self.assertEqual(self.models['google--gemini-4-argon']['redirects_to'], 'gemini-4-carbon')
         self.assertEqual(rows['meta--muse-wonder-1-0']['cached_input'], 0.20)
         self.assertNotIn('google--gemini-3-5-flash', rows)
         self.assertEqual(self.models['google--gemini-3-7-flash']['redirects_to'], 'gemini-3.8-flash')
@@ -178,11 +176,11 @@ class CatalogTests(unittest.TestCase):
         k=self.models['kimi--kimi-k3-1-pro']
         kh=self.models['kimi--kimi-k3-1-pro-highspeed']
         mf=self.models['minimax--m3-1-flash']
-        self.assertEqual(k['openness'],'Closed')
-        self.assertEqual(kh['openness'],'Closed')
+        self.assertEqual(k['openness'],'Open')
+        self.assertEqual(kh['openness'],'Open')
         self.assertEqual(k['total_parameters_b'],2800)
         self.assertEqual(k['active_parameters_b'],104)
-        self.assertEqual(k['weights_expected_by'],'2026-11-04')
+        self.assertEqual(k['weight_release_date'],'2026-11-04')
         self.assertEqual(kh['hosted_variant_of'],k['id'])
         self.assertEqual(mf['openness'],'Open')
         self.assertEqual((mf['total_parameters_b'],mf['active_parameters_b']),(428,23))
@@ -191,7 +189,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual((rates['kimi--kimi-k3-1-pro-highspeed']['input'],rates['kimi--kimi-k3-1-pro-highspeed']['cached_input'],rates['kimi--kimi-k3-1-pro-highspeed']['output']),(4,0.2,20))
         self.assertEqual((rates['minimax--m3-1-flash']['input'],rates['minimax--m3-1-flash']['cached_input'],rates['minimax--m3-1-flash']['output']),(0.15,0.015,0.6))
         self.assertIn('| MiniMax | MiniMax M3.1 Flash | Open |',make_table())
-        self.assertIn('| Kimi | Kimi K3.1 Pro | Closed |',make_table())
+        self.assertIn('| Kimi | Kimi K3.1 Pro | Open |',make_table())
 
     def test_mistral_large4_is_public_at_new_price(self):
         model=self.models['mistral--mistral-large-4']
@@ -218,7 +216,7 @@ class CatalogTests(unittest.TestCase):
     def test_hy4_openrouter_undiscounted_price(self):
         model=self.models['tencent-openrouter--hy4']
         self.assertEqual(model['name'],'Hy4')
-        self.assertEqual(model['openness'],'Closed')
+        self.assertEqual(model['openness'],'Open')
         self.assertEqual((model['total_parameters_b'],model['active_parameters_b']),(770,49))
         self.assertEqual(model['api_model_id'],'tencent/hy4')
         rate=next(r for r in self.rates if r['id']==model['id'])
@@ -227,7 +225,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual((rate['input'],rate['cached_input'],rate['output']),(0.834,0.042,2.501))
         self.assertEqual(rate['pricing_basis'],'undiscounted_list_price')
         self.assertEqual(rate['current_promotion']['input'],0.417)
-        self.assertIn('| Tencent / OpenRouter | Hy4 | Closed |',make_table())
+        self.assertIn('| Tencent / OpenRouter | Hy4 | Open |',make_table())
 
     def test_fable52_and_muse_ember(self):
         rates={r['id']:r for r in self.rates}
@@ -273,7 +271,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_hy4_flash_standard_price_not_promo(self):
         model=self.models['tencent-openrouter--hy4-flash']
-        self.assertEqual(model['openness'],'Closed')
+        self.assertEqual(model['openness'],'Open')
         self.assertEqual((model['total_parameters_b'],model['active_parameters_b']),(224,12))
         self.assertEqual(model['api_model_id'],'tencent/hy4-flash')
         rate=next(r for r in self.rates if r['id']==model['id'])
@@ -283,7 +281,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(rate['pricing_basis'],'undiscounted_list_price')
         self.assertEqual((rate['current_promotion']['input'],rate['current_promotion']['cached_input'],rate['current_promotion']['output']),(0.035,0.0015,0.1405))
         table=make_table()
-        self.assertIn('| Tencent / OpenRouter | Hy4 Flash | Closed |',table)
+        self.assertIn('| Tencent / OpenRouter | Hy4 Flash | Open |',table)
         self.assertNotIn('Hy4 Flash (Promo)',table)
         self.assertNotIn('Hy4 Flash (Regular Price)',table)
 
@@ -332,6 +330,18 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(r['context_tiers'],[])
         self.assertEqual(r['rate_type'],'standard')
         self.assertIn('| Meta | Muse Ember 1.1 | Closed |',make_table())
+
+    def test_international_qwen_and_gemini_rates(self):
+        expected = {
+            'Qwen4-Max': (1.5, None, 4.5),
+            'Qwen4-35B-A3B': (0.06, 0.003, 0.36),
+            'Gemini 4 Hydrogen': (1.5, 0.075, 7.5),
+            'Gemini 4 Neon': (3, 0.15, 15),
+        }
+        for label, amounts in expected.items():
+            rows = [r for r in self.rates if r['label'] == label]
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(tuple(rows[0][k] for k in ('input', 'cached_input', 'output')), amounts)
 
     def test_table_row_count(self):
         table=make_table()

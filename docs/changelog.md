@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-26 — Catalog corrections
+
+Added Gemini 4 Hydrogen and Neon, Qwen4-Max and Qwen4-35B-A3B. Removed both Argon rates after the Carbon migration and removed the expired Ember 1.1 launch offer. Verified open weights for Kimi K3.1 Pro (including Highspeed), Hy4 and Hy4 Flash.
+
 ## 2026-12-26 — December model prices
 
 Added Mistral 5 Nano and Flash, Claude Opus and Sonnet 5.6, and Hy4.1 Flash. The Tencent row ranks the list price. Kimi K3.2 Flash uses announced rates while [self-service API access](https://platform.kimi.com/docs/pricing/chat) and downloadable weights are pending.

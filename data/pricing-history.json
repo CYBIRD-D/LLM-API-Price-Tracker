@@ -595,6 +595,132 @@
         "pricing_source": "https://openrouter.ai/tencent/hy4.1-flash"
       },
       "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:32:16Z",
+      "price_id": "google--gemini-4-argon-promo",
+      "old": {
+        "input": 2,
+        "cached_input": 0.1,
+        "output": 10,
+        "rate_type": "promo",
+        "notes": "1M context; implicit caching only; offer through Nov 30, 2026",
+        "pricing_source": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud"
+      },
+      "new": null,
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:32:16Z",
+      "price_id": "google--gemini-4-argon-regular",
+      "old": {
+        "input": 4,
+        "cached_input": 0.2,
+        "output": 20,
+        "rate_type": "regular",
+        "notes": "1M context; implicit caching only; from Dec 1, 2026",
+        "pricing_source": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud"
+      },
+      "new": null,
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:32:16Z",
+      "price_id": "google--gemini-4-hydrogen",
+      "old": null,
+      "new": {
+        "input": 1.5,
+        "cached_input": 0.075,
+        "output": 7.5,
+        "rate_type": "standard",
+        "notes": "1M context, implicit caching only",
+        "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-hydrogen"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:32:16Z",
+      "price_id": "google--gemini-4-neon",
+      "old": null,
+      "new": {
+        "input": 3,
+        "cached_input": 0.15,
+        "output": 15,
+        "rate_type": "standard",
+        "notes": "1M context, implicit caching only",
+        "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-neon"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:32:16Z",
+      "price_id": "kimi--kimi-k3-1-pro",
+      "old": {
+        "input": 2,
+        "cached_input": 0.2,
+        "output": 10,
+        "rate_type": "standard",
+        "notes": "1M context; 5-min cache write $2/MTok; planned Open release by Nov 4 (not yet released)",
+        "pricing_source": "https://platform.kimi.ai/"
+      },
+      "new": {
+        "input": 2,
+        "cached_input": 0.2,
+        "output": 10,
+        "rate_type": "standard",
+        "notes": "1M context; 5-min cache write $2/MTok",
+        "pricing_source": "https://platform.kimi.ai/"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:32:16Z",
+      "price_id": "meta--muse-ember-1-1",
+      "old": {
+        "input": 0.07,
+        "cached_input": 0.002,
+        "output": 0.35,
+        "rate_type": "standard",
+        "notes": "1M context; no long-context surcharge; normal list price; temporary free launch access through Dec 15, 23:59 PST",
+        "pricing_source": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+      },
+      "new": {
+        "input": 0.07,
+        "cached_input": 0.002,
+        "output": 0.35,
+        "rate_type": "standard",
+        "notes": "1M context, no long-context surcharge",
+        "pricing_source": "https://dev.meta.ai/docs/pricing-rate-limits"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:32:16Z",
+      "price_id": "qwen--qwen4-35b-a3b",
+      "old": null,
+      "new": {
+        "input": 0.06,
+        "cached_input": 0.003,
+        "output": 0.36,
+        "rate_type": "standard",
+        "notes": "Singapore, International deployment. 1M context.",
+        "pricing_source": "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:32:16Z",
+      "price_id": "qwen--qwen4-max",
+      "old": null,
+      "new": {
+        "input": 1.5,
+        "cached_input": null,
+        "output": 4.5,
+        "rate_type": "standard",
+        "notes": "International, up to 1M tokens. Cache price requires a console check.",
+        "pricing_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
     }
   ]
 }

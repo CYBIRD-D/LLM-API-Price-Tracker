@@ -138,11 +138,11 @@
       ]
     },
     {
-      "name": "Tencent Hy4 Flash weight-release announcement",
-      "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
+      "name": "Tencent Hy4 Flash weights",
+      "url": "https://huggingface.co/tencent/Hy4-flash",
       "patterns": [
-        "open-source",
-        "Hy4 flash"
+        "Hy4 flash",
+        "Tencent Hy License"
       ]
     },
     {
@@ -162,9 +162,10 @@
       ]
     },
     {
-      "name": "Muse Ember 1.1 launch rates",
-      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "name": "Muse Ember 1.1 standard rates",
+      "url": "https://dev.meta.ai/docs/pricing-rate-limits",
       "patterns": [
+        "Muse Ember 1.1",
         "$0.07",
         "$0.35",
         "$0.002"
