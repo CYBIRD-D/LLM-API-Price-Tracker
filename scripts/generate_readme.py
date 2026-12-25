@@ -24,22 +24,22 @@ def escape(s):
 FAMILIES = {
     'Hy4 Flash / Hy4.1 Flash': (
         ('Hy4 Flash', 'Hy4.1 Flash'),
-        '1M context. List rates shown. Discounted rates on Dec 26 were $0.035 / $0.0015 / $0.1405.'),
+        '1M context. Dec 26 offer $0.035/$0.0015/$0.1405'),
     'Muse Spark 1.1/1.2/1.3 / Muse Spark Open': (
         ('Muse Spark 1.1/1.2/1.3', 'Muse Spark Open'),
-        '1M context. Versions 1.1–1.3 are closed. Only Spark Open has public weights.'),
+        '1M context. Only Spark Open has public weights'),
     'GLM-5.1/5.2/5.3/5.4': (
         ('GLM-5.1', 'GLM-5.2/5.3', 'GLM-5.4'),
-        '5.1 supports 200K context. Versions 5.2–5.4 support 1M.'),
-    'Grok 4.6/4.7': (('Grok 4.6', 'Grok 4.7'), '500K context. From 200K tokens, $4 input / $1 cache / $12 output.'),
+        '200K for 5.1, 1M for 5.2–5.4'),
+    'Grok 4.6/4.7': (('Grok 4.6', 'Grok 4.7'), '500K context. ≥200K → $4/$1/$12'),
     'Gemini 4 Hydrogen / Gemini Helium': (
-        ('Gemini 4 Hydrogen', 'Gemini Helium'), '1M context, implicit caching only. Output includes thinking tokens.'),
+        ('Gemini 4 Hydrogen', 'Gemini Helium'), '1M, implicit cache only. Thinking billed as output'),
     'Claude Sonnet 5.5/5.6': (('Claude Sonnet 5.5', 'Claude Sonnet 5.6'), '1M context. Cache writes (5m/1h) $2.50/$4.'),
     'Claude Opus 5.5/5.6': (('Claude Opus 5.5', 'Claude Opus 5.6'), '1M context. Cache writes (5m/1h) $5/$8.'),
     'GPT-6.1/6.2 Sol': (('GPT-6.1 Sol', 'GPT-6.2 Sol'),
-        '1.05M context. Above 272K input, $4 / $0.20 / $15. Cache writes (30m/12h) $2.50/$5 short, $5/$10 long.'),
+        '1.05M context. >272K → $4/$0.20/$15'),
     'GPT-6.2/6.3 Astra': (('GPT-6.2 Astra', 'GPT-6.3 Astra'),
-        '1.05M context. Above 272K input, $16 / $0.80 / $60. Cache writes (30m/12h) $10/$20 short, $20/$40 long.'),
+        '1.05M context. >272K → $16/$0.80/$60'),
 }
 
 

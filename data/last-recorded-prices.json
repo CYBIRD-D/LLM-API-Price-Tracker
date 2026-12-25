@@ -14,7 +14,7 @@
       "cached_input": 0.002,
       "output": 0.2,
       "rate_type": "contributor",
-      "notes": "1M context; prompts/outputs may be used to improve Meta products",
+      "notes": "1M context. Meta may reuse prompts and outputs.",
       "pricing_source": "https://openrouter.ai/meta/muse-spark-1.3-contributor"
     },
     "qwen--qwen3-5-flash": {
@@ -38,7 +38,7 @@
       "cached_input": 0.01,
       "output": 0.5,
       "rate_type": "standard",
-      "notes": "≤100K; >100K: $0.50 input / $0.05 cache / $2.50 output",
+      "notes": ">100K → $0.50/$0.05/$2.50",
       "pricing_source": "https://platform.claude.com/docs/en/models/haiku-5-5/overview"
     },
     "qwen--qwen3-8-flash": {
@@ -62,7 +62,7 @@
       "cached_input": 0.003,
       "output": 0.6,
       "rate_type": "off_peak",
-      "notes": "1M context; 1214 update (unchanged API rates); off-peak pricing",
+      "notes": "1M context",
       "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing/"
     },
     "mistral--mistral-small-4": {
@@ -102,7 +102,7 @@
       "cached_input": 0.006,
       "output": 1.2,
       "rate_type": "peak",
-      "notes": "1M context; 1214 update (unchanged API rates); peak pricing",
+      "notes": "1M context",
       "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing/"
     },
     "qwen--qwen3-7-plus-promo": {
@@ -198,7 +198,7 @@
       "cached_input": 0.075,
       "output": 3.75,
       "rate_type": "promo",
-      "notes": "Introductory price through Dec 31, 2026; 3.7 retired (redirects to 3.8)",
+      "notes": "Through Dec 31, 2026. 3.7 redirects to 3.8",
       "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing"
     },
     "kimi--kimi-k2-6": {
@@ -254,7 +254,7 @@
       "cached_input": 0.07,
       "output": 2.1,
       "rate_type": "standard",
-      "notes": "1M context; Oct 29 open release; current official standard API price",
+      "notes": "1M context",
       "pricing_source": "https://docs.mistral.ai/models/mistral-large-4-0"
     },
     "glm-z-ai--glm-5-1": {
@@ -294,7 +294,7 @@
       "cached_input": 0.15,
       "output": 7.5,
       "rate_type": "regular",
-      "notes": "Standard price from Jan 1, 2027; 3.7 retired (redirects to 3.8)",
+      "notes": "From Jan 1, 2027. 3.7 redirects to 3.8",
       "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing"
     },
     "mistral--mistral-medium-3-5": {
@@ -486,7 +486,7 @@
       "cached_input": 0.2,
       "output": 20,
       "rate_type": "standard",
-      "notes": "1M context; Meta Model API / OpenRouter; Wonder Full is subscription-only",
+      "notes": "1M context. Wonder Full requires a subscription",
       "pricing_source": "https://dev.meta.ai/models/muse-wonder"
     },
     "minimax--m2-7": {
@@ -502,7 +502,7 @@
       "cached_input": 0.06,
       "output": 1.2,
       "rate_type": "standard",
-      "notes": "≤512K prompt; >512K: $0.60 input / $0.12 cache / $2.40 output; permanent 50% discount",
+      "notes": ">512K → $0.60/$0.12/$2.40. Permanent 50% cut",
       "pricing_source": "https://platform.minimax.io/docs/guides/pricing-paygo"
     },
     "minimax--m3-priority": {
@@ -510,7 +510,7 @@
       "cached_input": 0.09,
       "output": 1.8,
       "rate_type": "priority",
-      "notes": "≤512K prompt; faster priority serving; >512K: $0.90/$0.18/$3.60; permanent 50% discount",
+      "notes": ">512K → $0.90/$0.18/$3.60. Permanent 50% cut",
       "pricing_source": "https://platform.minimax.io/docs/guides/pricing-paygo"
     },
     "minimax--m2-7-highspeed": {
@@ -518,7 +518,7 @@
       "cached_input": 0.06,
       "output": 2.4,
       "rate_type": "highspeed",
-      "notes": "Same open M2.7 model, faster serving; ~205K context; cache write $0.375/MTok",
+      "notes": "~205K context. Cache write $0.375",
       "pricing_source": "https://platform.minimax.io/docs/guides/pricing-paygo"
     },
     "meta-openrouter--muse-spark-open": {
@@ -534,7 +534,7 @@
       "cached_input": 0.015,
       "output": 0.6,
       "rate_type": "standard",
-      "notes": "1M context; model weights now publicly available; multimodal input",
+      "notes": "1M context, multimodal input",
       "pricing_source": "https://www.minimax.io/blog/minimax-m31f"
     },
     "kimi--kimi-k3-1-pro": {
@@ -550,7 +550,7 @@
       "cached_input": 0.2,
       "output": 20,
       "rate_type": "highspeed",
-      "notes": "Same K3.1 Pro model, 2–3× faster; 1M context; 5-min cache write $4/MTok",
+      "notes": "1M context, 2–3× faster. 5m cache write $4",
       "pricing_source": "https://platform.kimi.ai/"
     },
     "openai--gpt-6-1-terra": {
@@ -558,7 +558,7 @@
       "cached_input": 0.05,
       "output": 5,
       "rate_type": "standard",
-      "notes": "1.05M context; >272K prompt: $2 input / $0.10 cache / $7.50 output; 30m cache write $1.25",
+      "notes": "1.05M context. >272K → $2/$0.10/$7.50. 30m write $1.25",
       "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
     },
     "tencent-openrouter--hy4": {
@@ -566,7 +566,7 @@
       "cached_input": 0.042,
       "output": 2.501,
       "rate_type": "standard",
-      "notes": "OpenRouter undiscounted list price; currently 50% off ($0.417 input / $0.021 cache / $1.251 output); 1.05M context",
+      "notes": "1.05M context. 50% off at $0.417/$0.021/$1.251",
       "pricing_source": "https://openrouter.ai/tencent/hy4"
     },
     "anthropic--claude-fable-5-2": {
@@ -574,7 +574,7 @@
       "cached_input": 0.2,
       "output": 40,
       "rate_type": "standard",
-      "notes": "1M context; 5m/1h cache writes $10/$16; optional Fast mode $16 input / $80 output; standard API price, no promo",
+      "notes": "1M. 5m/1h writes $10/$16. Fast mode $16/$80",
       "pricing_source": "https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2"
     },
     "meta--muse-ember-1-0": {
@@ -582,7 +582,7 @@
       "cached_input": 0.004,
       "output": 0.5,
       "rate_type": "standard",
-      "notes": "1M context; up to 200K input; >200K: $0.30 input / $0.012 cache / $1.50 output (whole request)",
+      "notes": "1M context. >200K → $0.30/$0.012/$1.50 on all tokens",
       "pricing_source": "https://dev.meta.ai/docs/pricing-rate-limits"
     },
     "google--gemini-4-carbon-standard": {
@@ -590,7 +590,7 @@
       "cached_input": 0.2,
       "output": 20,
       "rate_type": "standard",
-      "notes": "1M context; implicit caching only; standard list price from Dec 1, 2026 (introductory $2/$0.10/$10 through Nov 30, not separately ranked)",
+      "notes": "1M context, implicit cache only",
       "pricing_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
     },
     "tencent-openrouter--hy4-flash": {
@@ -638,7 +638,7 @@
       "cached_input": 0.05,
       "output": 3.1,
       "rate_type": "standard",
-      "notes": "1M context; standard API from Dec 3; latest tariff corroborated by recent independent pricing records; official page snapshot stale.",
+      "notes": "1M context. Rates from secondary sources",
       "pricing_source": "https://platform.minimax.io/docs/guides/pricing-paygo"
     },
     "meta--muse-ember-1-1": {
@@ -702,7 +702,7 @@
       "cached_input": 0.006,
       "output": 1.2,
       "rate_type": "standard",
-      "notes": "Announced prices only. Self-service API pending. 1M context, weights planned.",
+      "notes": "1M context. Announced rates, self-service API pending",
       "pricing_source": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
     },
     "tencent-openrouter--hy4-1-flash": {
@@ -734,7 +734,7 @@
       "cached_input": null,
       "output": 4.5,
       "rate_type": "standard",
-      "notes": "International, up to 1M tokens. Cache price requires a console check.",
+      "notes": "International, 1M. Check console for cache rate",
       "pricing_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
     },
     "qwen--qwen4-35b-a3b": {
@@ -742,7 +742,7 @@
       "cached_input": 0.003,
       "output": 0.36,
       "rate_type": "standard",
-      "notes": "Singapore, International deployment. 1M context.",
+      "notes": "1M context, Singapore (International)",
       "pricing_source": "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b"
     }
   }
