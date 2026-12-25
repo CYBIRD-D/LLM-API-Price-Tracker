@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-26 — Group matching rates
+
+Grouped nine families while preserving the individual catalog records. Verified GLM-5.4 weights and refreshed long-context and cache details for Grok, GPT and Claude.
+
 ## 2026-12-26 — Catalog corrections
 
 Added Gemini 4 Hydrogen and Neon, Qwen4-Max and Qwen4-35B-A3B. Removed both Argon rates after the Carbon migration and removed the expired Ember 1.1 launch offer. Verified open weights for Kimi K3.1 Pro (including Highspeed), Hy4 and Hy4 Flash.

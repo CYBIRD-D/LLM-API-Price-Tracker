@@ -125,7 +125,7 @@ For consistency with the requested **normal-price-only** treatment (also used fo
 
 **MiniMax M4:** The [official model repository](https://github.com/MiniMax-AI/MiniMax-M4) specifies 2.74T total / 66B active and states that weights will follow. Standard API prices from the December 3 launch are $0.80/$0.05/$3.10, corroborated by [recent pricing records](https://aitokencost.dev/models/minimax-m4/) and [OpenRouter](https://openrouter.ai/minimax/minimax-m4?view=api).
 
-The official [Z.ai pricing page](https://docs.z.ai/guides/overview/pricing) and [MiniMax pricing page](https://platform.minimax.io/docs/guides/pricing-paygo) remain canonical tariff references, but accessible snapshots did not yet list the new models; the records explicitly mark secondary corroboration rather than claiming direct verification from those stale snapshots. Both models remain Closed until matching downloadable weights are verified. No unverified context surcharge or promotional tariff is added.
+The official [Z.ai pricing page](https://docs.z.ai/guides/overview/pricing) and [MiniMax pricing page](https://platform.minimax.io/docs/guides/pricing-paygo) remain canonical tariff references, but accessible snapshots did not yet list the new models; the records explicitly mark secondary corroboration rather than claiming direct verification from those stale snapshots. On December 26, Z.ai listed the tariff and provided [GLM-5.4 weights](https://huggingface.co/zai-org/GLM-5.4/tree/main). No unverified context surcharge or promotional tariff is added.
 
 ## 2026-12-11 — Muse Ember 1.1
 
@@ -134,3 +134,9 @@ Meta's [developer announcement](https://dev.meta.ai/resources/blog/build-with-mu
 ## 2026-12-26 — Qwen4 international pricing
 
 Use the International deployment tier for both Qwen4 models. Alibaba lists a cache hit price for [Qwen4-35B-A3B](https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b). Its [cache documentation](https://www.alibabacloud.com/help/en/model-studio/context-cache) excludes Qwen4-Max from the usual percentages, so the cache price remains unverified.
+
+## Grouping leaderboard rows
+
+Review family membership in `FAMILIES` in [the generator](../scripts/generate_readme.py) whenever a new version enters the catalog. Group only the same provider and product line at matching standard prices, including cache reads and writes, context surcharges, promotions and data terms. A missing cache price cannot establish a new match. A different maximum context capacity alone does not change the rate. Paid options outside the ranked service tier do not affect standard pricing.
+
+The generator checks the reviewed sets on each build. Keep the original model IDs, tariff records and source URLs. A change in a group's rates splits it back into its source rows. Update the group notes when billing terms change. The [OpenAI caching guide](https://developers.openai.com/api/docs/guides/prompt-caching) documents write multipliers for the Sol and Astra rows.

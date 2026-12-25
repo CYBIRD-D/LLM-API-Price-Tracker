@@ -721,6 +721,132 @@
         "pricing_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
       },
       "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:55:35Z",
+      "price_id": "anthropic--claude-opus-5-5",
+      "old": {
+        "input": 4,
+        "cached_input": 0.2,
+        "output": 20,
+        "rate_type": "standard",
+        "notes": "1M context",
+        "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      },
+      "new": {
+        "input": 4,
+        "cached_input": 0.2,
+        "output": 20,
+        "rate_type": "standard",
+        "notes": "1M context",
+        "pricing_source": "https://platform.claude.com/docs/en/models/opus-5-5/overview"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:55:35Z",
+      "price_id": "anthropic--claude-sonnet-5-5",
+      "old": {
+        "input": 2,
+        "cached_input": 0.1,
+        "output": 10,
+        "rate_type": "standard",
+        "notes": "Cache read reduced to $0.10 on Oct 7",
+        "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing"
+      },
+      "new": {
+        "input": 2,
+        "cached_input": 0.1,
+        "output": 10,
+        "rate_type": "standard",
+        "notes": "Cache read reduced to $0.10 on Oct 7",
+        "pricing_source": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:55:35Z",
+      "price_id": "glm-z-ai--glm-5-4",
+      "old": {
+        "input": 1.4,
+        "cached_input": 0.26,
+        "output": 4.4,
+        "rate_type": "standard",
+        "notes": "1M context; standard API from Dec 2; latest tariff corroborated by recent independent pricing records; official page snapshot stale.",
+        "pricing_source": "https://docs.z.ai/guides/overview/pricing"
+      },
+      "new": {
+        "input": 1.4,
+        "cached_input": 0.26,
+        "output": 4.4,
+        "rate_type": "standard",
+        "notes": "1M context. Standard API available since Dec 2.",
+        "pricing_source": "https://docs.z.ai/guides/overview/pricing"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:55:35Z",
+      "price_id": "openai--gpt-6-1-sol",
+      "old": {
+        "input": 2,
+        "cached_input": 0.1,
+        "output": 10,
+        "rate_type": "standard",
+        "notes": "1.05M context; >272K: $4/$0.20/$15",
+        "pricing_source": "https://developers.openai.com/api/docs/pricing"
+      },
+      "new": {
+        "input": 2,
+        "cached_input": 0.1,
+        "output": 10,
+        "rate_type": "standard",
+        "notes": "1.05M context; >272K: $4/$0.20/$15",
+        "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:55:35Z",
+      "price_id": "xai--grok-4-7",
+      "old": {
+        "input": 2,
+        "cached_input": 0.5,
+        "output": 6,
+        "rate_type": "standard",
+        "notes": "500K context; ≥200K: $4/$12",
+        "pricing_source": "https://docs.x.ai/developers/pricing"
+      },
+      "new": {
+        "input": 2,
+        "cached_input": 0.5,
+        "output": 6,
+        "rate_type": "standard",
+        "notes": "500K context. From 200K tokens, $4 input / $1 cache / $12 output.",
+        "pricing_source": "https://docs.x.ai/developers/pricing"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
+    },
+    {
+      "recorded_at_utc": "2026-12-25T18:55:35Z",
+      "price_id": "xai-grok-4-5--grok-4-6",
+      "old": {
+        "input": 2,
+        "cached_input": 0.5,
+        "output": 6,
+        "rate_type": "standard",
+        "notes": "<200K; ≥200K: $4/$12",
+        "pricing_source": "https://docs.x.ai/developers/pricing"
+      },
+      "new": {
+        "input": 2,
+        "cached_input": 0.5,
+        "output": 6,
+        "rate_type": "standard",
+        "notes": "500K context. From 200K tokens, $4 input / $1 cache / $12 output.",
+        "pricing_source": "https://docs.x.ai/developers/pricing"
+      },
+      "note": "Local catalog change only; not a vendor announcement date."
     }
   ]
 }

@@ -770,11 +770,19 @@
       "cached_input": 0.5,
       "output": 6,
       "rate_type": "standard",
-      "notes": "500K context; ≥200K: $4/$12",
+      "notes": "500K context. From 200K tokens, $4 input / $1 cache / $12 output.",
       "pricing_source": "https://docs.x.ai/developers/pricing",
-      "pricing_verified_at": null,
-      "pricing_review": "imported_from_previous_table",
-      "context_tiers": [],
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
+      "context_tiers": [
+        {
+          "min_prompt_tokens": 200000,
+          "max_prompt_tokens": 500000,
+          "input": 4,
+          "cached_input": 1,
+          "output": 12
+        }
+      ],
       "promo_guaranteed_through": null,
       "promo_ends_on": null,
       "data_policy": "standard_or_unspecified",
@@ -893,9 +901,9 @@
       "output": 10,
       "rate_type": "standard",
       "notes": "1.05M context; >272K: $4/$0.20/$15",
-      "pricing_source": "https://developers.openai.com/api/docs/pricing",
-      "pricing_verified_at": null,
-      "pricing_review": "imported_from_previous_table",
+      "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
       "context_tiers": [
         {
           "min_prompt_tokens": 272001,
@@ -908,7 +916,9 @@
       "promo_guaranteed_through": null,
       "promo_ends_on": null,
       "data_policy": "standard_or_unspecified",
-      "time_tier_utc": null
+      "time_tier_utc": null,
+      "cache_write": 2.5,
+      "cache_write_12h": 5
     },
     {
       "id": "anthropic--claude-sonnet-5-5",
@@ -921,14 +931,16 @@
       "output": 10,
       "rate_type": "standard",
       "notes": "Cache read reduced to $0.10 on Oct 7",
-      "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing",
-      "pricing_verified_at": null,
-      "pricing_review": "imported_from_previous_table",
+      "pricing_source": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
       "context_tiers": [],
       "promo_guaranteed_through": null,
       "promo_ends_on": null,
       "data_policy": "standard_or_unspecified",
-      "time_tier_utc": null
+      "time_tier_utc": null,
+      "cache_write": 2.5,
+      "cache_write_1h": 4.0
     },
     {
       "id": "openai--gpt-6-sol",
@@ -1105,14 +1117,16 @@
       "output": 20,
       "rate_type": "standard",
       "notes": "1M context",
-      "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing",
-      "pricing_verified_at": null,
-      "pricing_review": "imported_from_previous_table",
+      "pricing_source": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
       "context_tiers": [],
       "promo_guaranteed_through": null,
       "promo_ends_on": null,
       "data_policy": "standard_or_unspecified",
-      "time_tier_utc": null
+      "time_tier_utc": null,
+      "cache_write": 5,
+      "cache_write_1h": 8.0
     },
     {
       "id": "openai--gpt-5-6-sol-promo",
@@ -1315,11 +1329,19 @@
       "cached_input": 0.5,
       "output": 6,
       "rate_type": "standard",
-      "notes": "<200K; ≥200K: $4/$12",
+      "notes": "500K context. From 200K tokens, $4 input / $1 cache / $12 output.",
       "pricing_source": "https://docs.x.ai/developers/pricing",
-      "pricing_verified_at": null,
-      "pricing_review": "imported_from_previous_table",
-      "context_tiers": [],
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
+      "context_tiers": [
+        {
+          "min_prompt_tokens": 200000,
+          "max_prompt_tokens": 500000,
+          "input": 4,
+          "cached_input": 1,
+          "output": 12
+        }
+      ],
       "promo_guaranteed_through": null,
       "promo_ends_on": null,
       "data_policy": "standard_or_unspecified",
@@ -1715,13 +1737,13 @@
       "output": 10,
       "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
       "notes": "1.05M context; >272K input: $4 input / $0.20 cache / $15 output; cache write (30m/12h): $2.50/$5",
-      "pricing_verified_at": "2026-11-18",
+      "pricing_verified_at": "2026-12-26",
       "pricing_review": "source_checked",
       "rate_type": "standard",
       "context_tiers": [
         {
           "min_prompt_tokens": 272001,
-          "max_prompt_tokens": 1050000,
+          "max_prompt_tokens": 922000,
           "input": 4,
           "cached_input": 0.2,
           "output": 15
@@ -1747,13 +1769,13 @@
       "output": 40,
       "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
       "notes": "1.05M context; >272K input: $16 input / $0.80 cache / $60 output; cache write (30m/12h): $10/$20",
-      "pricing_verified_at": "2026-11-18",
+      "pricing_verified_at": "2026-12-26",
       "pricing_review": "source_checked",
       "rate_type": "standard",
       "context_tiers": [
         {
           "min_prompt_tokens": 272001,
-          "max_prompt_tokens": 1050000,
+          "max_prompt_tokens": 922000,
           "input": 16,
           "cached_input": 0.8,
           "output": 60
@@ -1810,10 +1832,10 @@
       "cached_input": 0.26,
       "output": 4.4,
       "rate_type": "standard",
-      "notes": "1M context; standard API from Dec 2; latest tariff corroborated by recent independent pricing records; official page snapshot stale.",
+      "notes": "1M context. Standard API available since Dec 2.",
       "pricing_source": "https://docs.z.ai/guides/overview/pricing",
-      "pricing_verified_at": "2026-12-07",
-      "pricing_review": "secondary_corroborated",
+      "pricing_verified_at": "2026-12-26",
+      "pricing_review": "source_checked",
       "pricing_corroboration": [
         "https://aitokencost.dev/models/glm-5.4/"
       ],
@@ -1966,7 +1988,9 @@
       "promo_guaranteed_through": null,
       "promo_ends_on": null,
       "data_policy": "standard_or_unspecified",
-      "time_tier_utc": null
+      "time_tier_utc": null,
+      "cache_write": 5,
+      "cache_write_1h": 8.0
     },
     {
       "id": "anthropic--claude-sonnet-5-6",
@@ -1986,7 +2010,9 @@
       "promo_guaranteed_through": null,
       "promo_ends_on": null,
       "data_policy": "standard_or_unspecified",
-      "time_tier_utc": null
+      "time_tier_utc": null,
+      "cache_write": 2.5,
+      "cache_write_1h": 4.0
     },
     {
       "id": "kimi--kimi-k3-2-flash",

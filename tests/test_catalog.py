@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from catalog import catalog, validate, combined, sorted_rates, access_display, params_display
-from generate_readme import make_table, money
+from generate_readme import make_table, money, display_rates
 
 class CatalogTests(unittest.TestCase):
     @classmethod
@@ -281,7 +281,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(rate['pricing_basis'],'undiscounted_list_price')
         self.assertEqual((rate['current_promotion']['input'],rate['current_promotion']['cached_input'],rate['current_promotion']['output']),(0.035,0.0015,0.1405))
         table=make_table()
-        self.assertIn('| Tencent / OpenRouter | Hy4 Flash | Open |',table)
+        self.assertIn('| Tencent / OpenRouter | Hy4 Flash / Hy4.1 Flash | Open |',table)
         self.assertNotIn('Hy4 Flash (Promo)',table)
         self.assertNotIn('Hy4 Flash (Regular Price)',table)
 
@@ -299,9 +299,10 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual((price['input'],price['cached_input'],price['output']),short)
             self.assertEqual((price['cache_write'],price['cache_write_12h']),write)
             tier=price['context_tiers'][0]
-            self.assertEqual((tier['min_prompt_tokens'],tier['max_prompt_tokens']),(272001,1050000))
+            self.assertEqual((tier['min_prompt_tokens'],tier['max_prompt_tokens']),(272001,922000))
             self.assertEqual((tier['input'],tier['cached_input'],tier['output']),long)
-            self.assertIn('| OpenAI | '+model['name']+' | Closed |',table)
+            group = 'GPT-6.2/6.3 Astra' if 'astra' in api_id else 'GPT-6.1/6.2 Sol'
+            self.assertIn('| OpenAI | '+group+' | Closed |',table)
         self.assertGreaterEqual(len(self.models),85)
         self.assertGreaterEqual(len(self.rates),79)
 
@@ -311,7 +312,7 @@ class CatalogTests(unittest.TestCase):
             ('minimax--m4',2740,66,(0.8,0.05,3.1)),
         ):
             model=self.models[mid]
-            self.assertEqual(model['openness'],'Closed')
+            self.assertEqual(model['openness'],'Open' if mid == 'glm-z-ai--glm-5-4' else 'Closed')
             self.assertEqual((model['total_parameters_b'],model['active_parameters_b']),(total,active))
             rate=next(r for r in self.rates if r['id']==mid)
             self.assertEqual((rate['input'],rate['cached_input'],rate['output']),prices)
@@ -345,7 +346,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_table_row_count(self):
         table=make_table()
-        self.assertEqual(len(table.splitlines()),len(self.rates)+2)
+        self.assertEqual(len(table.splitlines()),len(display_rates(self.models, self.rates))+2)
 
 if __name__=='__main__':
     unittest.main()
